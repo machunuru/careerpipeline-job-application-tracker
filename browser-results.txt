@@ -1,0 +1,6 @@
+Attempt: CHROMIUM_PATH=/usr/bin/chromium python browser-check.py
+Result: NOT RUN — browser launch failed before the UI could be tested.
+  - [pid=19] <process did exit: exitCode=127, signal=null>
+  - [pid=19][err] /usr/bin/chromium: 153: exec: /usr/lib/chromium/chromium: not found
+Browser test exit: 1
+[pid=19][err] /usr/bin/chromium: 153: exec: /usr/lib/chromium/chromium: not found

@@ -1,0 +1,27 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> careerpipeline-job-application-tracker@1.0.0 test
+> node --test tests.mjs
+
+✔ dates are real calendar dates; offsets cross year boundaries (16.058876ms)
+✔ validation rejects missing fields, invalid URLs, priorities, and dates (4.957991ms)
+✔ new records default to saved and have history (7.415753ms)
+✔ stage progression sets application date once and records changes (15.017449ms)
+✔ invalid transitions roll back and repeated stages are idempotent (8.591424ms)
+✔ metadata edits preserve workflow fields (16.048397ms)
+✔ search uses literal wildcard characters and handles case (6.594259ms)
+✔ priority and stage filters combine (5.57821ms)
+✔ follow-up windows respect boundaries and closed records (6.74378ms)
+✔ sample data aggregate and source counts agree (23.076798ms)
+✔ SQLite persists records and does not reseed deleted demo data (15.148666ms)
+✔ CSV safely quotes delimiters and spreadsheet formulas (0.523829ms)
+✔ deleting data removes history and missing rows report not found (7.076231ms)
+✔ HTTP API: CRUD, workflow conflicts, history, filters and CSV (660.221371ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4371.394171
